@@ -1,4 +1,3 @@
-// Arxitektura auditiga yozilish modali
 document.addEventListener("DOMContentLoaded", () => {
   const modal = document.getElementById("auditModal");
   const openBtns = document.querySelectorAll(".open-modal-btn");
