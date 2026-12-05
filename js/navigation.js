@@ -1,4 +1,3 @@
-// Mobil menyuni ochish va yopish
 document.addEventListener("DOMContentLoaded", () => {
   const menuToggle = document.getElementById("menuToggle");
   const navLinks = document.getElementById("navLinks");
