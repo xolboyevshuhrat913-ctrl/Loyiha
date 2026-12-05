@@ -1,4 +1,3 @@
-// Hero qismidagi interaktiv CI/CD deploy simulyatori
 document.addEventListener("DOMContentLoaded", () => {
   const runBtn = document.getElementById("runDeployBtn");
   const output = document.getElementById("terminalOutput");
